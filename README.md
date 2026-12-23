@@ -16,7 +16,7 @@ Software developer at ABKO (Davines Türkiye) in Istanbul. I build LLM chatbots,
 
 ### Currently learning
 
-LangGraph and agent design, RAG and vector databases, LLM evaluation; web development at Workintech.
+LangGraph and agent design, RAG and vector databases, LLM evaluation; Full Stack Development program at Workintech.
 
 ### Contact
 
